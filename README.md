@@ -6,26 +6,26 @@ Hum is built with [Pixel](https://pixelgui.com/), a framework for drawing graphi
 
 ![Hum Overview showing sample weather and a two-week agent usage chart](overview.png)
 
-## Install
+## Download and open Hum
 
-The current release is for **Apple silicon Macs**. You’ll need [Node.js](https://nodejs.org/) and a compatible terminal.
+You’ll need an **Apple silicon Mac**, [Node.js](https://nodejs.org/), and a terminal like **Rex** or **Ghostty**. To check for Node.js, open your terminal and type `node --version`. If you see a version number, you’re ready. If the command is missing, install Node.js and reopen your terminal.
 
-1. Download **hum-macos-arm64.zip** from the [latest release](https://github.com/Hey-Stu/hum/releases/latest).
-2. Unzip it and keep the extracted `hum` folder together.
-3. If you extracted it in Downloads, run this from your terminal:
+1. [Download Hum for Mac](https://github.com/Hey-Stu/hum/releases/download/v0.1.0/hum-macos-arm64.zip).
+2. In Finder, open **Downloads** and double-click the ZIP to extract it. Leave the resulting **hum** folder in Downloads for now.
+3. Open Rex or Ghostty, paste this command, and press Return:
 
    ```sh
    ~/Downloads/hum/bin/hum.mjs
    ```
 
-In Rex, Hum opens in a side pane. In Ghostty and other compatible terminals, it opens in the current pane. Add `--here` to open it in the current pane in Rex too.
+That’s the command to open Hum again whenever you want. In Rex, it opens a side pane. In Ghostty, it opens in the current pane. If you move the **hum** folder, update the path in the command to match.
 
-## Use Hum
+## What to do on your first launch
 
-- **Overview** shows today’s token usage, a two-week usage chart, and your streak. It reads Claude Code and Codex session logs already on your machine. If you’re starting fresh, run a session and press `R` to refresh.
-- **Weather** shows current conditions and the forecast on Overview. Open **Settings** and choose a city to enable it.
-- **Agenda** shows your upcoming events and highlights what’s happening now and next. Add an iCalendar feed URL in **Settings** to enable it.
-- **Profile** lets you set your display name, handle, badge, and terminal pet in **Settings**. Your preferences are stored locally.
+- **See your usage.** Hum opens on Overview and looks for Claude Code and Codex session logs already on your Mac. If it says **No agent sessions yet**, run a session in either tool and press `R` in Hum.
+- **Set up weather and your profile.** Click **Settings** at the top or press the comma key. Choose your city for the weather and add your name or pick a pet under **Profile**.
+- **Connect your calendar.** In **Settings**, add your calendar’s iCalendar feed URL. Press `2` to see your Agenda and `1` to go back to Overview.
+- **Close Hum.** Press `Q`.
 
 ## Keyboard shortcuts
 
