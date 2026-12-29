@@ -6,19 +6,27 @@ Hum is built with [Pixel](https://pixelgui.com/), a framework for drawing graphi
 
 ![Hum Overview showing sample weather and a two-week agent usage chart](overview.png)
 
-## Download and open Hum
+## Install Hum
 
-You’ll need an **Apple silicon Mac**, [Node.js](https://nodejs.org/), and a terminal like **Rex** or **Ghostty**. To check for Node.js, open your terminal and type `node --version`. If you see a version number, you’re ready. If the command is missing, install Node.js and reopen your terminal.
+You’ll need an **Apple silicon Mac**, [Node.js](https://nodejs.org/), and a terminal like **Rex** or **Ghostty**. Run `node --version` to check whether Node.js is installed.
 
-1. [Download Hum for Mac](https://github.com/Hey-Stu/hum/releases/download/v0.1.0/hum-macos-arm64.zip).
-2. In Finder, open **Downloads** and double-click the ZIP to extract it. Leave the resulting **hum** folder in Downloads for now.
-3. Open Rex or Ghostty, paste this command, and press Return:
+Paste this into your terminal once:
 
-   ```sh
-   ~/Downloads/hum/bin/hum.mjs
-   ```
+```sh
+installer=$(mktemp)
+curl -fsSL https://github.com/Hey-Stu/hum/releases/download/v0.1.0/install.sh -o "$installer" && sh "$installer"
+rm -f "$installer"
+```
 
-That’s the command to open Hum again whenever you want. In Rex, it opens a side pane. In Ghostty, it opens in the current pane. If you move the **hum** folder, update the path in the command to match.
+The installer puts Hum in your home folder and adds the command to your PATH in zsh, the default macOS shell, if needed. Open a new terminal tab and type:
+
+```sh
+hum
+```
+
+In Rex, Hum opens in a side pane. In Ghostty, it opens in the current pane. Use `hum --here` to open it in your current Rex pane.
+
+If you prefer a manual download, [get the ZIP](https://github.com/Hey-Stu/hum/releases/download/v0.1.0/hum-macos-arm64.zip), extract it in Downloads, and run `~/Downloads/hum/bin/hum.mjs`.
 
 ## What to do on your first launch
 
