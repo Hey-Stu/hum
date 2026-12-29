@@ -1,0 +1,3 @@
+allowBuilds:
+  '@zenbu-labs/pixel': true
+  esbuild: true

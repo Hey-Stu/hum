@@ -1,0 +1,9 @@
+node_modules
+dist
+debug.log
+frame.log
+.dev.pid
+*.png
+!assets/**/*.png
+
+/reference.jpg

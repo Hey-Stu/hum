@@ -1,0 +1,34 @@
+{
+  "name": "hum",
+  "private": true,
+  "main": "dist/main.js",
+  "bin": {
+    "hum": "bin/hum.mjs"
+  },
+  "scripts": {
+    "dev": "node scripts/dev.mjs",
+    "build": "rm -rf dist && tsc -p tsconfig.build.json",
+    "start": "pnpm build && pixel . --",
+    "launch": "pixel . --",
+    "typecheck": "tsc -p tsconfig.json",
+    "test": "vitest run",
+    "frame": "pnpm build && python3 scripts/frame.py"
+  },
+  "dependencies": {
+    "@zenbu-labs/pixel": "^0.2.21",
+    "ical.js": "^2.2.1",
+    "react": "^18.3.1"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "@types/react": "^18.3.0",
+    "typescript": "^5.5.0",
+    "vitest": "^3.2.7"
+  },
+  "trustedDependencies": [
+    "@zenbu-labs/pixel"
+  ],
+  "allowScripts": {
+    "@zenbu-labs/pixel": true
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "results": [
+    { "name": "Springfield", "admin1": "Illinois", "country": "United States", "latitude": 39.8, "longitude": -89.65 },
+    { "name": "Springfield", "admin1": "Missouri", "country": "United States", "latitude": 37.21, "longitude": -93.29 },
+    { "name": "Invalid", "latitude": 91, "longitude": 0 }
+  ]
+}
